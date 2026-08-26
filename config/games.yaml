@@ -1,0 +1,30 @@
+games:
+  - id: fsu_stanford_2025_10_18
+    home_team: Stanford
+    away_team: Florida State
+    date: 2025-10-18
+    kalshi_series_ticker: "KXNCAAFGAME"
+    kalshi_market_ticker: "KXNCAAFGAME-25OCT18FSUSTAN"
+    kalshi_ticker_source: "URL slug, not API-confirmed"  # update to "API-confirmed" after Step 1 verification
+    espn_event_id: null  # TODO: discover via ESPN scoreboard API
+    injury_events:
+      - id: castellanos_concussion
+        player: Tommy Castellanos
+        team: Florida State
+        confidence: high
+        source: "targeting call + postgame confirmation"
+        # Wallclock estimate: first tweets about the hit appear at 2025-10-19T05:50:09Z.
+        # The play itself occurred ~30s before first tweet. Best estimate: 05:49:35Z.
+        # This is 10:49 PM PDT / 1:49 AM EDT — late 4th quarter, ~2:00 game clock remaining.
+        # Source: data/events/fsu_stanford_2025_10_18_injury_tweets.csv
+        approx_game_clock: "~2:00 remaining, 4th quarter"
+        wallclock_ts: "2025-10-19T05:49:35Z"  # estimated; first tweet at 05:50:09Z
+        wallclock_ts_confidence: "estimated_-30s_from_first_tweet"
+        # Additional confirmation timestamps from tweet data:
+        # 05:50:09Z - First tweet (@ByJayClemons) about the hit
+        # 05:51:04Z - Beat reporter Liam Rooney (Tallahassee Democrat) reports hit
+        # 05:53:10Z - Kevin Sperry (backup QB) confirmed in game (247Sports)
+        # 05:54:54Z - @RedditCFB confirms targeting + Sperry at 2-minute mark
+        # 05:56:19Z - Yahoo Sports reports Castellanos out
+        # 05:58:19Z - ESPN reports targeting ejection + Castellanos out
+        description: "Removed via concussion protocol after targeting hit (Mitch Leigber ejected). True freshman Kevin Sperry entered at QB. FSU trailing 20-13 at time of injury."

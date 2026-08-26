@@ -1,0 +1,9 @@
+# Phase 2 stub — populate with verified beat reporter handles before use.
+# Adding a new reporter means editing this file only; no code changes required.
+reporters:
+  florida_state:
+    - handle: "@LiamRooneyFSU"  # placeholder — confirm real handle before Phase 2
+      tier: beat_reporter
+  stanford:
+    - handle: null              # TODO: identify Stanford beat reporters for Phase 2
+      tier: beat_reporter
